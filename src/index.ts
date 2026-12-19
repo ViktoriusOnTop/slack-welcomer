@@ -20,8 +20,9 @@ const app = new App({
             await say(`OMGGG <@${message.user}> IS A TURDDDD EWW STINKYYYYYYYYYYYYYY (<3)`)
         }
     })
-    app.command("explode", async ({ command, say }) =>{
-        await say(`... <@${command.user}>. you dare wake me up. wow yor so uncool like you wont even let a bro sleep. :skulk: i thought you were cool man :claude-head-shaking-horizontally:.`)
+    app.command("explode", async ({ command, ack, respond }) =>{
+        await ack();
+        await respond(`... <@${command.user}>. you dare wake me up. wow yor so uncool like you wont even let a bro sleep. :skulk: i thought you were cool man :claude-head-shaking-horizontally:.`)
     })
 
     await app.start(process.env.PORT || 3000);
