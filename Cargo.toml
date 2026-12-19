@@ -1,8 +1,0 @@
-[package]
-name = "bot"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
-dotenvy = "0.15.7"
-slack-volt = "0.1.1"
