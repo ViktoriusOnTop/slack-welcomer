@@ -11,10 +11,7 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="75038332-73ea-4820-aed0-2d9108bff581" name="Changes" comment="code working channel join">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
-    </list>
+    <list default="true" id="75038332-73ea-4820-aed0-2d9108bff581" name="Changes" comment="fix error (oops)" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -143,6 +140,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="code working channel join" />
-    <option name="LAST_COMMIT_MESSAGE" value="code working channel join" />
+    <MESSAGE value="add customization" />
+    <MESSAGE value="fix error (oops)" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix error (oops)" />
   </component>
 </project>
